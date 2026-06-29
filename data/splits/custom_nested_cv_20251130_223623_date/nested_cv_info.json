@@ -1,0 +1,105 @@
+{
+  "timestamp": "20251130_223623",
+  "dataset": "./data/datacubes_bands_day10_2016_2024/hab_sample_with_datacube.csv",
+  "time_col": "date",
+  "outer_folds": 3,
+  "inner_folds": 2,
+  "folds": {
+    "outer_fold_1": {
+      "test": {
+        "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_1/test.csv",
+        "size": 3870
+      },
+      "outer_train": {
+        "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_1/outer_train.csv",
+        "size": 2811
+      },
+      "inner_folds": {
+        "inner_fold_1": {
+          "train": {
+            "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_1/inner_fold_1/train.csv",
+            "size": 1405
+          },
+          "val": {
+            "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_1/inner_fold_1/val.csv",
+            "size": 1406
+          }
+        },
+        "inner_fold_2": {
+          "train": {
+            "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_1/inner_fold_2/train.csv",
+            "size": 1406
+          },
+          "val": {
+            "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_1/inner_fold_2/val.csv",
+            "size": 1405
+          }
+        }
+      }
+    },
+    "outer_fold_2": {
+      "test": {
+        "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_2/test.csv",
+        "size": 3079
+      },
+      "outer_train": {
+        "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_2/outer_train.csv",
+        "size": 3602
+      },
+      "inner_folds": {
+        "inner_fold_1": {
+          "train": {
+            "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_2/inner_fold_1/train.csv",
+            "size": 1801
+          },
+          "val": {
+            "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_2/inner_fold_1/val.csv",
+            "size": 1801
+          }
+        },
+        "inner_fold_2": {
+          "train": {
+            "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_2/inner_fold_2/train.csv",
+            "size": 1801
+          },
+          "val": {
+            "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_2/inner_fold_2/val.csv",
+            "size": 1801
+          }
+        }
+      }
+    },
+    "outer_fold_3": {
+      "test": {
+        "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_3/test.csv",
+        "size": 1498
+      },
+      "outer_train": {
+        "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_3/outer_train.csv",
+        "size": 5183
+      },
+      "inner_folds": {
+        "inner_fold_1": {
+          "train": {
+            "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_3/inner_fold_1/train.csv",
+            "size": 2591
+          },
+          "val": {
+            "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_3/inner_fold_1/val.csv",
+            "size": 2592
+          }
+        },
+        "inner_fold_2": {
+          "train": {
+            "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_3/inner_fold_2/train.csv",
+            "size": 2592
+          },
+          "val": {
+            "file": "./data/splits/custom_nested_cv_20251130_223623_date/outer_fold_3/inner_fold_2/val.csv",
+            "size": 2591
+          }
+        }
+      }
+    }
+  }
+}
